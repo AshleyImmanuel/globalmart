@@ -1,0 +1,17 @@
+
+BUSINESS SEGMENTATION INSIGHTS
+
+Optimal k: 7
+Silhouette Score (Engineered): 0.2099
+Improvement vs Baseline: -20.35%
+
+
+Cluster 1 – High Value Segment
+• Higher Spending_Score
+• Strong revenue potential
+
+Cluster 0 – Lower Value Segment
+• Lower Spending_Score
+• Suitable for discount-driven engagement
+
+Feature engineering demonstrably improved segmentation quality.

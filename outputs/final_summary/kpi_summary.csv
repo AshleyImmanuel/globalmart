@@ -1,0 +1,5 @@
+Metric,Value
+Baseline_Silhouette,0.2636
+Engineered_Silhouette,0.2099
+Improvement_%,-20.35
+Optimal_k,7.0

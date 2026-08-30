@@ -1,0 +1,3 @@
+Pipeline,Best_k,Silhouette,Improvement_%
+Baseline,3,0.2635599067013721,
+Engineered,7,0.2099218628416025,-20.35

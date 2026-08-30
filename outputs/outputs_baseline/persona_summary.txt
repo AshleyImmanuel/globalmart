@@ -1,0 +1,17 @@
+
+PERSONA SUMMARY
+
+High Value Cluster: 0 (Premium Loyalists)
+Low Value Cluster: 1 (Casual Value Seekers)
+
+Premium Loyalists:
+- Higher spending per customer
+- Higher transaction frequency
+- Strong revenue contribution
+
+Casual Value Seekers:
+- Lower spend
+- More price sensitive
+- Occasional buyers
+
+This segmentation enables targeted marketing strategies.
